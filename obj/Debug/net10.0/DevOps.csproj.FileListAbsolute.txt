@@ -1,0 +1,14 @@
+D:\DevOps\DevOps\bin\Debug\net10.0\DevOps.exe
+D:\DevOps\DevOps\bin\Debug\net10.0\DevOps.deps.json
+D:\DevOps\DevOps\bin\Debug\net10.0\DevOps.runtimeconfig.json
+D:\DevOps\DevOps\bin\Debug\net10.0\DevOps.dll
+D:\DevOps\DevOps\bin\Debug\net10.0\DevOps.pdb
+D:\DevOps\DevOps\obj\Debug\net10.0\DevOps.GeneratedMSBuildEditorConfig.editorconfig
+D:\DevOps\DevOps\obj\Debug\net10.0\DevOps.AssemblyInfoInputs.cache
+D:\DevOps\DevOps\obj\Debug\net10.0\DevOps.AssemblyInfo.cs
+D:\DevOps\DevOps\obj\Debug\net10.0\DevOps.csproj.CoreCompileInputs.cache
+D:\DevOps\DevOps\obj\Debug\net10.0\DevOps.dll
+D:\DevOps\DevOps\obj\Debug\net10.0\refint\DevOps.dll
+D:\DevOps\DevOps\obj\Debug\net10.0\DevOps.pdb
+D:\DevOps\DevOps\obj\Debug\net10.0\DevOps.genruntimeconfig.cache
+D:\DevOps\DevOps\obj\Debug\net10.0\ref\DevOps.dll
